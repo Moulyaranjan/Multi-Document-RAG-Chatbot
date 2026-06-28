@@ -1,0 +1,8 @@
+.env
+venv/
+__pycache__/
+uploaded_docs/
+faiss_db/
+voice.wav
+answer.mp3
+*.pdf
