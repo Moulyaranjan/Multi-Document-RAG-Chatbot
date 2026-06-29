@@ -15,3 +15,25 @@ Retriever
 Gemini
      ↓
 Answer + Sources
+
+## Screenshots
+
+### Home page
+
+![Home](screenshots/home.png)
+
+### Upload documents
+
+![Upload](screenshots/upload.png)
+
+### Notes Generation
+
+![Notes](screenshots/notes.png)
+
+### Quiz Generation
+
+![Quiz](screenshots/quiz.png)
+
+### Sidebar
+
+![Sidebar](screenshots/sidebar.png)
